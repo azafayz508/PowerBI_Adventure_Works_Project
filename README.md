@@ -59,7 +59,7 @@ Star schema: `Sales Data` and `Returns Data` fact tables, connected to the Calen
 | 🔮 What-if | Adjusted Price, Adjusted Revenue, Adjusted Profit |
 
 <img width="412" height="482" alt="image" src="https://github.com/user-attachments/assets/b3dd99b3-8134-4bc1-82cf-5ef55f272d01" />
-<img width="415" height="851" alt="image" src="https://github.com/user-attachments/assets/b2e66c83-497c-4680-beab-820a75e1d6a4" />
+<img width="286" height="847" alt="image" src="https://github.com/user-attachments/assets/d96c7de8-f348-4673-8167-0a9792d93f46" />
 <img width="412" height="597" alt="image" src="https://github.com/user-attachments/assets/d0268d73-98e3-47df-9f9b-a61419f85003" />
 <img width="525" height="165" alt="image" src="https://github.com/user-attachments/assets/1645aade-ac30-44f0-b3cb-d4b844afacd0" />
 
@@ -77,7 +77,7 @@ Star schema: `Sales Data` and `Returns Data` fact tables, connected to the Calen
 
 ▶️ How to Open
 
-1. Download `AdventureWorks_Report.pbix`
+1. Download `AdventureWorks_Report.pbip`
 2. Open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free)
 3. Use the left sidebar to switch pages
 

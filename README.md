@@ -77,7 +77,7 @@ Star schema: `Sales Data` and `Returns Data` fact tables, connected to the Calen
 
 ▶️ How to Open
 
-1. Download `AdventureWorks_Report.pbip`
+1. Download `AdventureWorks_Report.pbix`
 2. Open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free)
 3. Use the left sidebar to switch pages
 

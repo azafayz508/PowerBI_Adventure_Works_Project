@@ -22,20 +22,24 @@ KPI cards, revenue trend, orders by category, Top 10 products and month-over-mon
 
 <img width="1320" height="740" alt="image" src="https://github.com/user-attachments/assets/3e0161fb-549b-48f6-9eeb-f5643e590beb" />
 
+
 2. 🌍 Map
 Sales by country, with buttons to filter by Europe, North America and Pacific.
 
 <img width="1318" height="742" alt="image" src="https://github.com/user-attachments/assets/749d6b37-4731-48ea-8e6a-46354c267ae1" />
+
 
 3. 📦 Product Detail
 Drillthrough page with targets vs actuals, a price what-if slider, anomaly detection and an auto-generated summary.
 
 <img width="1317" height="742" alt="image" src="https://github.com/user-attachments/assets/0f255488-2c06-4674-b832-d328c17deec6" />
 
+
 4. 👥 Customer Detail
 Customer trends, orders by income and occupation, and the Top 100 customers.
 
 <img width="1317" height="741" alt="image" src="https://github.com/user-attachments/assets/3cbe0820-b70a-4f01-81aa-717c6ee05510" />
+
 
 
 🗂️ Data Model
@@ -54,13 +58,11 @@ Star schema: `Sales Data` and `Returns Data` fact tables, connected to the Calen
 | 🎯 Targets | Revenue Target, Order Target, Profit Target Gap |
 | 🔮 What-if | Adjusted Price, Adjusted Revenue, Adjusted Profit |
 
-<p>
-  <img src="images/06_data_tables.png" width="32%" alt="Data tables">
-  <img src="images/07_dax_measures_1.png" width="32%" alt="DAX measures part 1">
-  <img src="images/08_dax_measures_2.png" width="32%" alt="DAX measures part 2">
-</p>
+<img width="412" height="482" alt="image" src="https://github.com/user-attachments/assets/b3dd99b3-8134-4bc1-82cf-5ef55f272d01" />
+<img width="415" height="851" alt="image" src="https://github.com/user-attachments/assets/b2e66c83-497c-4680-beab-820a75e1d6a4" />
+<img width="412" height="597" alt="image" src="https://github.com/user-attachments/assets/d0268d73-98e3-47df-9f9b-a61419f85003" />
+<img width="525" height="165" alt="image" src="https://github.com/user-attachments/assets/1645aade-ac30-44f0-b3cb-d4b844afacd0" />
 
----
 
 💡 Key Insights (Jan 2020 – Jun 2022)
 
